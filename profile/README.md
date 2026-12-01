@@ -34,6 +34,19 @@ Explore the [Beacon homepage](https://beacons.gg/), read the
 [Beacon Hosting](https://beacons.gg/hosting). Server operators manage their servers in the
 [operator console](https://console.beacons.gg).
 
+## Games and servers
+
+The [game directory](https://beacons.gg/games) lists the games built on Beacon. The
+[server directory](https://beacons.gg/servers) lists the servers that games can add to their map.
+
+The example games are open source. Read their code to see how a game uses the Client SDK.
+
+| Game                                                       | What the game is                                                | License    |
+| ---------------------------------------------------------- | --------------------------------------------------------------- | ---------- |
+| [Watchfire](https://github.com/beacons-gg/games.watchfire) | a BBS-style door game, played in your terminal or over ssh      | Apache-2.0 |
+| [STACKED](https://github.com/beacons-gg/games.stacked)     | a quick poker roguelike that you play for cards at real places  | Apache-2.0 |
+| [Elsewhere](https://github.com/beacons-gg/games.elsewhere) | a co-op text adventure on the real map, played in your terminal | Apache-2.0 |
+
 ## Repositories
 
 | Repository                                                   | What the repository holds                                            | License    |
