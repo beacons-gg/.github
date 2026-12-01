@@ -34,6 +34,17 @@ Explore the [Beacon homepage](https://beacons.gg/), read the
 [Beacon Hosting](https://beacons.gg/hosting). Server operators manage their servers in the
 [operator console](https://console.beacons.gg).
 
+## Repositories
+
+| Repository                                                   | What the repository holds                                            | License    |
+| ------------------------------------------------------------ | -------------------------------------------------------------------- | ---------- |
+| [beacon.core](https://github.com/beacons-gg/beacon.core)     | the wire contract, the client SDK and the presets Beacon builds with | Apache-2.0 |
+| [beacon.server](https://github.com/beacons-gg/beacon.server) | the server, its Atlas toolchain and the five-flow driver             | AGPL-3.0   |
+| [beacon.admin](https://github.com/beacons-gg/beacon.admin)   | the operator console and its plugin contract                         | Apache-2.0 |
+
+The packages are on npm under the [`@beaconsgg`](https://www.npmjs.com/org/beaconsgg) scope. The
+server and console images are on GitHub Container Registry under `ghcr.io/beacons-gg`.
+
 ## Games and servers
 
 The [game directory](https://beacons.gg/games) lists the games built on Beacon. The
@@ -46,17 +57,6 @@ The example games are open source. Read their code to see how a game uses the Cl
 | [Watchfire](https://github.com/beacons-gg/games.watchfire) | a BBS-style door game, played in your terminal or over ssh      | Apache-2.0 |
 | [STACKED](https://github.com/beacons-gg/games.stacked)     | a quick poker roguelike that you play for cards at real places  | Apache-2.0 |
 | [Elsewhere](https://github.com/beacons-gg/games.elsewhere) | a co-op text adventure on the real map, played in your terminal | Apache-2.0 |
-
-## Repositories
-
-| Repository                                                   | What the repository holds                                            | License    |
-| ------------------------------------------------------------ | -------------------------------------------------------------------- | ---------- |
-| [beacon.core](https://github.com/beacons-gg/beacon.core)     | the wire contract, the client SDK and the presets Beacon builds with | Apache-2.0 |
-| [beacon.server](https://github.com/beacons-gg/beacon.server) | the server, its Atlas toolchain and the five-flow driver             | AGPL-3.0   |
-| [beacon.admin](https://github.com/beacons-gg/beacon.admin)   | the operator console and its plugin contract                         | Apache-2.0 |
-
-The packages are on npm under the [`@beaconsgg`](https://www.npmjs.com/org/beaconsgg) scope. The
-server and console images are on GitHub Container Registry under `ghcr.io/beacons-gg`.
 
 ## Contact
 
